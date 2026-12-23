@@ -1,0 +1,6 @@
+#cloud-config
+package_update: true
+packages: [iperf3, mtr-tiny, fping, jq]
+runcmd:
+  - [sh, -c, "iperf3 -s -D --logfile /var/log/iperf3.log"]
+  - [sh, -c, "touch /root/ready"]

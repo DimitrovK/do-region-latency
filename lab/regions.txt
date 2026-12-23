@@ -1,0 +1,11 @@
+nyc3 s-1vcpu-1gb
+tor1 s-1vcpu-1gb
+sfo2 s-1vcpu-1gb
+ric1 s-1vcpu-1gb-intel
+mkc1 s-1vcpu-1gb-intel
+ams3 s-1vcpu-1gb
+lon1 s-1vcpu-1gb
+fra1 s-1vcpu-1gb
+blr1 s-1vcpu-1gb
+sgp1 s-1vcpu-1gb
+syd1 s-1vcpu-1gb

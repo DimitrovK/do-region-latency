@@ -1,0 +1,6 @@
+lab/key
+lab/key.pub
+lab/known_hosts
+lab/ssh_config
+__pycache__/
+.venv/
